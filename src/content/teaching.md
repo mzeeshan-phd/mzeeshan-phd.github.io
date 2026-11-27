@@ -28,8 +28,8 @@ I have taught computer networks, security and core computer science at undergrad
 
 ### Sohar University, Oman (2025 – present)
 
-- **Postgraduate:** Advanced Database Systems (2025–26), Manage Software Security (2025–26)
-- **Undergraduate:** Switching and Routing Techniques (2026–27), Computer Architecture and Organization (2025–26), Operating System (2025–26)
+- **Postgraduate:** Advanced Database Systems (2025–26), Software Security (2025–26)
+- **Undergraduate:** Switching and Routing Techniques (2026–27), Human Computer Interaction (2026–27), Network Security (2026–27), Computer Architecture and Organization (2025–26), Operating System and Security (2025–26)
 
 ### National University of Sciences and Technology (NUST), Islamabad (2016 – 2025)
 

@@ -19,7 +19,7 @@ PAGES = ["index", "research", "publications", "funding", "teaching", "service", 
 REDIRECTS = {"/awards/": "/cv/", "/services/": "/service/", "/contact/": "/"}
 
 # Key numbers on the home page.
-STATS = [("40", "peer-reviewed papers"), ("1,280", "citations"), ("16", "h-index"),
+STATS = [("40", "peer-reviewed papers"), ("1,285", "citations"), ("16", "h-index"),
          ("10", "MS theses supervised"), ("4 yrs", "industry R&D as PI")]
 # Latest items on the home page; the full list is in content/news.md.
 HOME_NEWS = [

@@ -39,7 +39,7 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 
 ## Research Metrics
 
-Google Scholar, November 2026: 1,280 citations, h-index 16, i10-index 19. Full list on the [Publications](/publications/) page.
+Google Scholar, November 2026: 1,285 citations, h-index 16, i10-index 19. Full list on the [Publications](/publications/) page.
 
 ## More
 
