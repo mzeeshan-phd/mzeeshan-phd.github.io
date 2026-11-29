@@ -49,7 +49,7 @@ This work keeps my academic research grounded in the practical constraints of op
 
 ## Research Group
 
-I supervise two Ph.D. students and eight MS students, and ten MS theses have been completed under my supervision. See [Group and prospective students](/group/).
+I have supervised 16 MS theses to completion, and currently supervise 8 MS and 2 Ph.D. students at NUST SEECS and Sohar University. See [Supervision](/supervision/) for every student, thesis and project.
 
 ## Earlier Research
 

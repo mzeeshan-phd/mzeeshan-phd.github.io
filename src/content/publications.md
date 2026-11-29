@@ -12,7 +12,7 @@ description: Journal articles and conference papers by Muhammad Zeeshan, PhD, SM
 
 ## All Publications
 
-\* marks a research student I supervised.
+\* marks a student I supervised.
 {: .note}
 
 {{PUBLIST}}

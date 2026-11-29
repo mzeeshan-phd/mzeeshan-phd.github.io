@@ -17,7 +17,7 @@ My group builds machine learning and deep learning systems for network intrusion
 
 {{SELECTED}}
 
-\* research student I supervised. Citation counts from Google Scholar, November 2026. [All 40 publications](/publications/)
+\* student I supervised. Citation counts from Google Scholar, November 2026. [All 40 publications](/publications/)
 {: .note}
 
 ## News

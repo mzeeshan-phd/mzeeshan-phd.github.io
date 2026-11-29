@@ -37,6 +37,10 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 - International Research Support Initiative Program (IRSIP) fellowship, Higher Education Commission (HEC), Pakistan: research visit to Michigan State University, USA, January – June 2015
 - Indigenous Ph.D. Fellowship, Batch III, Higher Education Commission (HEC), Pakistan, 2007 – 2013
 
+## Supervision
+
+Supervised 16 MS theses to completion; currently supervising 8 MS and 2 Ph.D. students; supervised or co-supervised 10 undergraduate final year projects. Full list on the [Supervision](/supervision/) page.
+
 ## Research Metrics
 
 Google Scholar, November 2026: 1,285 citations, h-index 16, i10-index 19. Full list on the [Publications](/publications/) page.
@@ -46,3 +50,4 @@ Google Scholar, November 2026: 1,285 citations, h-index 16, i10-index 19. Full l
 - [Research](/research/) and [Funding and projects](/funding/)
 - [Teaching](/teaching/)
 - [Leadership and service](/service/)
+- [Supervision](/supervision/)

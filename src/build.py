@@ -12,15 +12,18 @@ ROOT = SRC.parent
 SITE_URL = "https://mzeeshan-phd.github.io"
 SITE_TITLE = "Muhammad Zeeshan"
 NAV = [("Home", "/"), ("Research", "/research/"), ("Publications", "/publications/"),
-       ("Funding and Projects", "/funding/"), ("Teaching", "/teaching/"),
-       ("Leadership and Service", "/service/"), ("CV", "/cv/")]
-PAGES = ["index", "research", "publications", "funding", "teaching", "service", "cv", "group", "news"]
+       ("Funding", "/funding/"), ("Teaching", "/teaching/"),
+       ("Service", "/service/"), ("Supervision", "/supervision/"), ("CV", "/cv/")]
+PAGES = ["index", "research", "publications", "funding", "teaching", "service", "cv", "supervision", "news"]
 # Old addresses that now point somewhere else.
-REDIRECTS = {"/awards/": "/cv/", "/services/": "/service/", "/contact/": "/"}
+REDIRECTS = {"/group/": "/supervision/", "/awards/": "/cv/", "/services/": "/service/", "/contact/": "/"}
 
 # Key numbers on the home page.
 STATS = [("40", "peer-reviewed papers"), ("1,285", "citations"), ("16", "h-index"),
-         ("10", "MS theses supervised"), ("4 yrs", "industry R&D as PI")]
+         ("16", "MS theses supervised"), ("4 yrs", "industry R&D as PI")]
+# Key numbers on the Supervision page.
+SUPSTATS = [("16", "MS theses completed"), ("8", "MS students in progress"), ("2", "Ph.D. students in progress"),
+            ("10", "undergraduate projects"), ("35", "thesis committees"), ("100+", "projects evaluated")]
 # Latest items on the home page; the full list is in content/news.md.
 HOME_NEWS = [
     ("Nov 2026", "Two papers accepted at IEEE ICoDT2 2026, Islamabad"),
@@ -33,7 +36,8 @@ HOME_NEWS = [
     ("2025", "Paper published at IEEE HONET 2025"),
 ]
 # Research students supervised by the site owner, marked with * in author lists.
-STUDENTS = ["M. A. Bilal", "M. Luqman", "C. Tanzeel", "Z. Rihan"]
+STUDENTS = ["M. A. Bilal", "M. Luqman", "Z. Rihan", "A. Maryam", "N. Fatima", "Z. Khalid", "A. Akram",
+            "Y. Nadeem", "H. Ali", "B. Javaid", "M. A. S. Khan", "A. Basit"]
 
 PUBS = json.loads((SRC / "data" / "publications.json").read_text(encoding="utf-8"))
 
@@ -84,7 +88,9 @@ def blocks():
         f"<div><b>{esc(n)}</b><span>{esc(t)}</span></div>" for n, t in STATS) + "</div>"
     news = '<ul class="news">' + "".join(
         f"<li><i>{esc(d)}</i>{esc(t)}</li>" for d, t in HOME_NEWS) + "</ul>"
-    return {"STATS": stats, "NEWS": news, "SELECTED": selected_html(), "PUBLIST": publist_html()}
+    supstats = '<div class="stats">' + "".join(
+        f"<div><b>{esc(n)}</b><span>{esc(t)}</span></div>" for n, t in SUPSTATS) + "</div>"
+    return {"SUPSTATS": supstats, "STATS": stats, "NEWS": news, "SELECTED": selected_html(), "PUBLIST": publist_html()}
 
 
 JSONLD = {
