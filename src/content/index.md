@@ -11,7 +11,7 @@ I work on artificial intelligence for network security. Over fifteen years of te
 
 I am an Associate Professor in the Faculty of Computing and Information Technology at [Sohar University](https://www.su.edu.om/), Oman, and a Senior Member of the IEEE. Previously I was on the faculty of the [National University of Sciences and Technology (NUST)](https://seecs.nust.edu.pk/faculty/muhammad-zeeshan-3/), Islamabad, for nine years, where I continue to supervise postgraduate research. I received my Ph.D. from NUST in 2016, with part of the research carried out at Michigan State University, USA.
 
-My group builds machine learning and deep learning systems for network intrusion detection and prevention, IoT and Industrial IoT security, phishing and malicious URL detection, and encrypted traffic analysis. More on the [Research](/research/) and [Supervision](/supervision/) pages.
+My group builds machine learning and deep learning systems for intrusion and botnet detection in IoT and Industrial IoT; phishing, URL and web security; DoS, DDoS and man-in-the-middle detection; encrypted traffic and device identification; and malware detection and AI-driven security operations, including agentic AI. I also collaborate on wearable sensing for health monitoring. More on the [Research](/research/) and [Supervision](/supervision/) pages.
 
 ## Selected Publications
 

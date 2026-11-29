@@ -9,7 +9,14 @@ I have supervised 16 MS theses to completion and currently supervise 8 MS and 2 
 
 {{SUPSTATS}}
 
-Student theses cover IoT and Industrial IoT intrusion and botnet detection; phishing and URL detection, including deep reinforcement learning and transformer models; DoS and DDoS detection and dataset development; man-in-the-middle and ARP spoofing detection; encrypted traffic classification, DNS tunneling and protocol identification; malware and SQL injection detection; cloud security and agentic AI for security investigation; and, as co-supervisor, wearable-sensor gait and human motion analysis.
+Student theses span the six themes of my [research](/research/):
+
+1. Intrusion and botnet detection for IoT and Industrial IoT
+2. Phishing, URL and web security, including SQL injection
+3. DoS, DDoS, man-in-the-middle and anomaly detection
+4. Encrypted traffic, DNS tunneling, and device and protocol identification
+5. Malware, cloud security and AI-driven security operations, including agentic AI
+6. Wearable sensing and applied machine learning (co-supervision)
 
 ## Ph.D. Students (2, in progress)
 

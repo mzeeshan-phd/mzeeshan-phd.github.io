@@ -54,18 +54,47 @@
 <h1>Research</h1>
 <p class="lead">My research applies artificial intelligence to network security. The aim is intrusion detection and prevention that is adaptive, efficient and deployable inside the network, and that closes the gap between results on research benchmarks and behaviour in operational networks.</p>
 <h2>Research Themes</h2>
-<h3>1. Intrusion detection for IoT, cloud and industrial networks</h3>
-<p><strong>Problem.</strong> IoT, cloud and industrial networks carry high-volume, heterogeneous traffic, and detection has to run on constrained devices and inside the network path.</p>
-<p><strong>Contribution.</strong> Protocol-based and feature-driven deep learning for intrusion detection on the UNSW-NB15 and BoT-IoT datasets, real-time SDN-based intrusion detection and prevention architectures, and IoT device identification. Ongoing work covers attention-driven deep learning for DDoS detection in cloud networks, lightweight hybrid autoencoders for ARP-based man-in-the-middle detection, LSTM-based autoencoders for IoT botnet and Industrial IoT intrusion detection, DNS tunneling detection, and adversarially hardened Android malware detection.</p>
-<p><strong>Impact.</strong> The two lead papers in this theme (IEEE Access 2022 and EURASIP JWCN 2021) have been cited 284 and 214 times.</p>
-<h3>2. Phishing detection and URL classification</h3>
-<p><strong>Problem.</strong> Web-based attacks increasingly evade blacklists and signature filters, and adversaries now generate novel phishing URLs synthetically.</p>
-<p><strong>Contribution.</strong> Feature engineering, deep learning, deep reinforcement learning and transformer-based hybrid models for phishing and malicious URL detection, including zero-content URL classification and detection of synthetically generated phishing URLs.</p>
-<p><strong>Impact.</strong> Zero-content URL classification was published at ICACS 2026, and journal-level work on reinforcement learning and transformer-based detection is in preparation.</p>
-<h3>3. Encrypted traffic, network intelligence and benchmarking</h3>
-<p><strong>Problem.</strong> Most traffic is now encrypted, and public security datasets are imbalanced and narrow, so models trained on them generalise poorly.</p>
-<p><strong>Contribution.</strong> Encrypted traffic classification with bidirectional LSTM and CNN architectures, IoT device and protocol identification from flow-level and protocol-level features, lightweight separation of DoS from DDoS attacks, comparative studies of data balancing techniques (SMOTE, bagging, chunking and GAN-based), and construction of merged benchmark datasets for cloud and 5G network security.</p>
-<p><strong>Impact.</strong> Encrypted traffic classification was published at AIIT 2025. The benchmark and data balancing studies are in preparation.</p>
+<p class="note">Each theme lists the related publications and the theses of students I supervise. Full student details are on the <a href="../supervision/">Supervision</a> page, and full references on the <a href="../publications/">Publications</a> page.</p>
+<h3>1. Intrusion and botnet detection for IoT and Industrial IoT</h3>
+<p>IoT and industrial networks carry high-volume, heterogeneous traffic, and detection has to run on constrained devices and inside the network path. This theme covers protocol- and feature-driven deep learning for intrusion detection, autoencoder-based and reinforcement learning-based detectors, and real-time SDN-based intrusion detection and prevention. It is my most established line of work: its two lead papers have been cited 284 and 214 times.</p>
+<ul>
+<li><strong>Publications:</strong> IEEE Access ’22 (protocol-based DoS and DDoS detection on UNSW-NB15 and BoT-IoT, 284 citations); EURASIP JWCN ’21 (IoT intrusion detection from application and transport layer features, 214 citations); J. Franklin Inst. ’25 (parameter-based in-network IDS for IoT); CMC ’22 and HONET ’21 (R-IDPS, a real-time SDN-based IDPS for IoT); IJACSA ’21 (survey of SDN-based IDPS using manufacturer usage description); HONET-ICT ’19 (IoT intrusion detection with neural networks, 130 citations); ICoDT2 ’26 (hybrid LSTM-autoencoder for IIoT intrusion detection)</li>
+<li><strong>Student theses:</strong> reinforcement learning-based intrusion detection for MQTT IoT networks with a hybrid DQN-LSTM (2026); hybrid LSTM-autoencoder intrusion detection for Industrial IoT (2025); twin LSTM autoencoders for IoT botnet detection (2025); IoT intrusion detection with a novel dataset (2024); malicious traffic detection in IoT networks (2020, 2023, 2024); parameter-based threat detection in network datasets (2022); Ph.D. on intelligent network security across networking datasets (in progress)</li>
+</ul>
+<h3>2. Phishing, URL and web security</h3>
+<p>Web-based attacks evade blacklists and signature filters, and adversaries now generate phishing URLs synthetically. This theme moves from feature engineering and ensembles to deep reinforcement learning and transformer models, and extends to web traffic control, browser forensics and SQL injection.</p>
+<ul>
+<li><strong>Publications:</strong> ICACS ’26 (identifying website applications through zero-content URL classification); ICoDT2 ’26 (rule-driven network traffic filtering via proxy interception); JISA ’24 (forensic analysis of the web browser lifecycle)</li>
+<li><strong>Student theses:</strong> a dual-tier attention fusion transformer for real and synthetic phishing URLs (2026); phishing detection with feature engineering and ensemble learning (2026); optimized deep reinforcement learning for phishing detection (2025); intelligent URL classification (2025); AI-based SQL injection detection (in progress)</li>
+<li><strong>Undergraduate projects:</strong> an AI-driven web platform and browser extension for real-time phishing detection (in progress); URL classification using AI (2025); real-time phishing website detection (2023)</li>
+</ul>
+<p>Journal versions of the transformer and reinforcement learning work are in preparation.</p>
+<h3>3. DoS, DDoS, man-in-the-middle and anomaly detection</h3>
+<p>Distinguishing related attack types, detecting spoofing with lightweight models, and building traffic datasets for training and evaluation. Related IoT work on DoS and DDoS detection is listed under theme 1.</p>
+<ul>
+<li><strong>Publications:</strong> ICACS ’26 (machine learning framework for MITM ARP spoofing detection); FIT ’24 (Trans-GAN for multi-type anomaly detection in network traffic)</li>
+<li><strong>Student theses:</strong> feature-optimized lightweight hybrid autoencoder for ARP-based man-in-the-middle detection (2025); feature-driven segregation of DoS and DDoS attacks (in progress)</li>
+<li><strong>Undergraduate projects:</strong> a DDoS network traffic dataset for deep learning-based prediction and prevention (2026); anomaly detection (2022) and flow control (2023) using packet header information</li>
+</ul>
+<h3>4. Encrypted traffic, device and protocol identification</h3>
+<p>Most traffic is now encrypted, so security has to work from what remains observable: flow statistics, protocol behaviour and side channels. This theme covers encrypted traffic classification, covert channels such as DNS tunneling, and identification of IoT devices and protocols.</p>
+<ul>
+<li><strong>Publications:</strong> AIIT ’25 (encrypted traffic classification with bidirectional LSTM and CNN); IEEE Access ’21 (survey of device identification and manufacturer usage description in IoT security, 77 citations); HONET-ICT ’19 (SNMP/MIB-based IoT control API)</li>
+<li><strong>Student theses:</strong> encrypted traffic classification for network intelligence and security; detection of DNS tunneling attacks; IoT device classification and protocol identification from flow-level and protocol-level features (all in progress)</li>
+</ul>
+<h3>5. Malware, data protection and AI-driven security operations</h3>
+<p>Moving from detection towards investigation and response: robust malware detection, protection of sensitive data, cloud security, and AI agents that help analysts investigate incidents.</p>
+<ul>
+<li><strong>Publications:</strong> HONET ’25 (adversarially hardened static Android malware detection); Multimed. Tools Appl. ’24 (hiding electronic patient records and watermarks in medical images); AIIT ’25 (secure synthetic image generation with self-attention GAN and blockchain)</li>
+<li><strong>Student theses:</strong> multi-stage malware detection from MITRE ATT&amp;CK technique sequences (in progress); latency-aware agentic AI for evidence-grounded investigation over enterprise logs (in progress); AI-powered cloud security (2026); holistic security for emerging network technologies (2026)</li>
+<li><strong>Undergraduate project:</strong> dark web analytics (2022)</li>
+</ul>
+<h3>6. Wearable sensing and applied machine learning (collaborative work)</h3>
+<p>Interdisciplinary work with colleagues on human motion analysis from body-worn inertial sensors, for health monitoring and affective computing.</p>
+<ul>
+<li><strong>Publications:</strong> Algorithms ’25 (Parkinson’s movement disorder detection and symptom identification); IEEE Sensors J. ’24 (detecting pre-impact fall causes); Appl. Sci. ’23 (affective states from human gait); IEEE Sensors J. ’20 (emotions from walking, using a chest-mounted smartphone)</li>
+<li><strong>Student theses:</strong> Ph.D. on human motion analysis using body-mounted inertial sensors (in progress, co-supervisor); human gait analysis for smart health care (2023, co-supervisor); AI-based credit scoring (in progress)</li>
+</ul>
 <h2>Industry Research and Development</h2>
 <p>From 2021 to 2025 I was R&amp;D consultant and Principal Investigator with Valyrian Systems Inc., USA, on a network security system that was deployed and remains in service. My work covered the system design, protocol identification from raw traffic, and AI-based attack identification. I also trained the engineers who joined the project.</p>
 <p>This work keeps my academic research grounded in the practical constraints of operational networks.</p>
@@ -74,6 +103,8 @@
 <li>Move from narrow, dataset-specific models towards generalised, multi-task security intelligence that works across heterogeneous networks.</li>
 <li>Validate detection models on real traffic captures and synthetic adversarial scenarios, beyond public benchmarks.</li>
 <li>Publish cloud-specific and 5G benchmark datasets with a consistent attack taxonomy.</li>
+<li>Use agentic AI to support security investigation and response, grounded in evidence from enterprise logs.</li>
+<li>Model attacks as sequences of MITRE ATT&amp;CK techniques for earlier, multi-stage detection.</li>
 <li>Secure Internet of Medical Things infrastructures for smart healthcare, under the MoHERI-funded project (2026 – 2028).</li>
 <li>Make detection robust to generated phishing content and adversarial inputs.</li>
 </ul>
@@ -81,10 +112,11 @@
 <p>I have supervised 16 MS theses to completion, and currently supervise 8 MS and 2 Ph.D. students at NUST SEECS and Sohar University. See <a href="../supervision/">Supervision</a> for every student, thesis and project.</p>
 <h2>Earlier Research</h2>
 <ul>
-<li><strong>Wireless mesh networks:</strong> analytical models of packet loss probability, medium access behaviour, interference and capacity in multi-hop wireless networks (EURASIP JWCN 2016, ICNP 2013).</li>
-<li><strong>Cognitive radio networks:</strong> spectrum handoff, routing and spectrum decision, and channel assignment (ICC 2012, VTC Fall 2013).</li>
-<li><strong>LTE:</strong> scheduling and resource allocation for service-class support (WCNC 2012, EURASIP JWCN 2013).</li>
-<li><strong>Other contributions:</strong> PCB escape routing algorithms, an SNMP/MIB-based IoT control API, WiFi access point selection, and wearable-sensor-based human motion analysis.</li>
+<li><strong>Wireless mesh networks:</strong> analytical models of packet loss probability, medium access behaviour, interference and capacity in multi-hop wireless networks (EURASIP JWCN ’16, ICNP ’13).</li>
+<li><strong>Cognitive radio networks:</strong> spectrum handoff, routing and spectrum decision, channel assignment and on-demand routing (ICC ’12, VTC Fall ’13, NGMAST ’16, ICET ’10).</li>
+<li><strong>LTE:</strong> scheduling and resource allocation for service-class support (WCNC ’12, FIT ’11, EURASIP JWCN ’13).</li>
+<li><strong>Wireless LANs, relays and sensor networks:</strong> access point selection and load balancing in WiFi (HONET-ICT ’18), relay selection in WiMAX (IJACSA ’19), and clustering and routing for wireless sensor networks (EURASIP JWCN ’21).</li>
+<li><strong>Other contributions:</strong> PCB escape routing algorithms (PeerJ Comput. Sci. ’21, IJACSA ’17, HONET-ICT ’17) and stereo camera depth calibration (IJACSA ’18).</li>
 </ul>
 </main>
 </div>
