@@ -20,7 +20,7 @@ REDIRECTS = {"/group/": "/supervision/", "/awards/": "/cv/", "/services/": "/ser
 
 # Key numbers on the home page.
 STATS = [("40", "peer-reviewed papers"), ("1,285", "citations"), ("16", "h-index"),
-         ("16", "MS theses supervised"), ("4 yrs", "industry R&D as PI")]
+         ("16", "MS theses completed"), ("10", "current MS and Ph.D. students"), ("4 yrs", "industry R&D as PI")]
 # Key numbers on the Supervision page.
 SUPSTATS = [("16", "MS theses completed"), ("8", "MS students in progress"), ("2", "Ph.D. students in progress"),
             ("10", "undergraduate projects"), ("35", "thesis committees"), ("100+", "projects evaluated")]
