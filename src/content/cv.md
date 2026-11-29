@@ -9,7 +9,7 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 ## Education
 
 - **Ph.D., Information Technology**, Department of Electrical Engineering, National University of Sciences and Technology (NUST), Islamabad, Pakistan, 2016
-    - QS World University Rankings 2027: NUST ranked #384 worldwide, and 131st in Electrical and Electronic Engineering
+    - NUST ranked #384 worldwide (QS World University Rankings 2027) and 131st in Electrical and Electronic Engineering (QS World University Rankings by Subject 2026)
     - Thesis: Interference and Capacity Analysis in Wireless Mesh Network
     - Adviser: Dr. Anjum Naveed. Co-adviser: Prof. Alex X. Liu
     - Part of the research was completed at Michigan State University, USA
@@ -20,7 +20,7 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 
 - **Associate Professor**, Faculty of Computing and Information Technology, Sohar University, Oman, Sep 2025 – present
 - **Associate Professor**, Department of Computer Science, School of Electrical Engineering and Computer Science, NUST, Islamabad, Jul 2022 – present (currently based at Sohar University)
-    - QS World University Rankings 2027: NUST ranked #384 worldwide, and joint 114th in Computer Science and Information Systems
+    - NUST ranked #384 worldwide (QS World University Rankings 2027) and joint 114th in Computer Science and Information Systems (QS World University Rankings by Subject 2026)
 - **Assistant Professor**, Department of Computer Science, School of Electrical Engineering and Computer Science, NUST, Islamabad, Nov 2016 – Jul 2022
 - **Research Fellow**, Department of Computer Science and Engineering, Michigan State University, USA, Jan 2015 – Jun 2015
     - QS World University Rankings 2027: Michigan State University ranked #182 worldwide
