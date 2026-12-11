@@ -30,12 +30,13 @@ I have taught computer networks, security and core computer science at undergrad
 
 - **Postgraduate:** Advanced Database Systems (2025–26), Software Security (2025–26)
 - **Undergraduate:** Switching and Routing Techniques (2026–27), Human Computer Interaction (2026–27), Network Security (2026–27), Computer Architecture and Organization (2025–26), Operating System and Security (2025–26)
+- **Cisco Networking Academy:** NetAcad Introduction to Networking used as a lab component (2025 – present)
 
 ### National University of Sciences and Technology (NUST), Islamabad (2016 – 2025)
 
 - **Postgraduate:** AI-Enabled Networking and Cybersecurity (Spring 2025), Wireless Sensor Networks (Spring 2023, 2024), Performance Analysis of Networks (Spring 2021, 2022), Wireless Networks (Spring 2017 – 2020)
 - **Undergraduate:** Computer Networks for Computer Science, Software Engineering and Data Science (Spring 2018, Fall 2018 – Fall 2024, Spring 2022, Spring 2023), Operating Systems (Fall 2016, Fall 2017, Spring 2024), Computer Programming (Fall 2016, Spring 2025), Fundamentals of Computer Programming (Spring 2017), Advanced Topics in Computing (Spring 2023), Fundamentals of ICT (Fall 2020)
-- **Cisco Networking Academy:** taught Computer Networks with NetAcad content to more than 80 students (Fall 2023); Instructor (2024 – 25); delivered four NetAcad courses to NUST students: Networking Basics, Introduction to Cybersecurity, C++ Essentials 1 and C Essentials 2
+- **Cisco Networking Academy:** NetAcad content in Computer Networks teaching and labs (2022 – 2025); Instructor (2024 – 2025); delivered four NetAcad courses: Networking Basics, Introduction to Cybersecurity, C++ Essentials 1 and C Essentials 2
 
 ### Iqra University, Islamabad Campus (2013 – 2016)
 
