@@ -24,7 +24,7 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 - **Assistant Professor**, Department of Computer Science, School of Electrical Engineering and Computer Science, NUST, Islamabad, Nov 2016 – Jul 2022
 - **Research Fellow**, Department of Computer Science and Engineering, Michigan State University, USA, Jan 2015 – Jun 2015
     - QS World University Rankings 2027: Michigan State University ranked #182 worldwide
-- **Assistant Professor**, Department of Computer Science, Iqra University, Islamabad, Feb 2013 – Oct 2016
+- **Assistant Professor**, Computing & Technology Department, Iqra University, Islamabad Campus, Feb 2013 – Oct 2016
 - **Visiting Faculty**, Department of Computer Science and Software Engineering, International Islamic University, Islamabad, Sep 2011 – Dec 2012
 
 ## Industry and R&D Experience
