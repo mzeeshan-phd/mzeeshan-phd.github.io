@@ -1,11 +1,50 @@
 ---
 title: Supervision
 permalink: /supervision/
-description: Ph.D., MS and undergraduate research supervised by Muhammad Zeeshan, PhD, SMIEEE, at NUST SEECS and Sohar University.
+description: How to study with Muhammad Zeeshan, PhD, SMIEEE (MS and Ph.D. in AI for network security at Sohar University and NUST SEECS), and his supervision record.
 ---
 
-I have supervised 16 MS theses to completion and currently supervise 8 MS and 2 Ph.D. students at NUST SEECS, Islamabad, and Sohar University, Oman. I have also supervised or co-supervised 10 undergraduate final year projects.
+I welcome MS and Ph.D. students who want to apply artificial intelligence to network and systems security. I currently supervise at Sohar University, Oman, and at NUST SEECS, Islamabad, Pakistan.
 {: .lead}
+
+## Prospective Students
+
+### Who I Am Looking For
+
+Students who are comfortable with computer networks and with programming in Python, and who want to build and test machine learning models on real traffic or security data. Prior research experience helps but is not required. Curiosity, persistence and careful experimental work matter most.
+
+### Open Topics
+
+- Agentic AI for security operations and incident investigation
+- Malware and attack detection from MITRE ATT&CK technique sequences
+- Security of the Internet of Medical Things
+- Phishing detection and URL classification
+- Intrusion detection for IoT and Industrial IoT networks
+- Encrypted traffic classification, and device and protocol identification
+
+You are welcome to propose your own topic within AI for network security.
+
+### Where You Can Study With Me
+
+| Route | Programmes | How to apply |
+|---|---|---|
+| Sohar University, Oman | M.Sc. Computer Science (Computer Security stream); Ph.D. in Computer Science | Through the [Sohar University Postgraduate Centre](https://su.edu.om/how-to-apply-pg) |
+| NUST SEECS, Islamabad, Pakistan | MS and Ph.D. in Computer Science and Information Technology | Through [NUST admissions](https://nust.edu.pk/admissions/) |
+
+Admission decisions, entry requirements, deadlines and fees are set by each university. Please check them on the official pages above.
+
+### How to Get in Touch
+
+1. Read a few of my recent [publications](/publications/) and check that your interests fit one of the topics above.
+2. Email [muhammad.zeeshan@ieee.org](mailto:muhammad.zeeshan@ieee.org) with the subject line **Prospective MS student** or **Prospective Ph.D. student**, followed by the university you are applying to.
+3. Attach your CV, your transcripts, and a one-page research proposal: the problem, why it matters, the data you would use, and how you would evaluate your results.
+4. Apply to the university through its official admissions process. Supervision can only be confirmed after admission.
+
+I read every message. If there is a good fit, I will reply, usually within two weeks.
+
+## Supervision Record
+
+I have supervised 16 MS theses to completion and currently supervise 8 MS and 2 Ph.D. students. I have also supervised or co-supervised 10 undergraduate final year projects.
 
 {{SUPSTATS}}
 
@@ -18,15 +57,17 @@ Student theses span the six themes of my [research](/research/):
 5. Malware, cloud security and AI-driven security operations, including agentic AI
 6. Wearable sensing and applied machine learning (co-supervision)
 
-## Ph.D. Students (2, in progress)
-
+<details class="record" open markdown="1">
+<summary>Ph.D. Students (2, in progress)</summary>
 | Student | Thesis | Programme | Since | Role |
 |---|---|---|---|---|
 | Nirmal Tariq | Intelligent Network Security Based on Exploration of Various Networking Datasets | Ph.D., NUST SEECS | 2022 | Supervisor |
 | Faraz Ahmad Bhatti | Human Motion Analysis Using Body-Mounted Inertial Sensors | Ph.D., NUST SEECS | 2021 | Co-supervisor |
 
-## MS Students (8, in progress)
+</details>
 
+<details class="record" open markdown="1">
+<summary>MS Students (8, in progress)</summary>
 | Student | Thesis | Programme | Intake |
 |---|---|---|---|
 | Mahmood Ali Amur Al Lamki | An AI-Based Approach for Robust SQL Injection Attack Detection | M.Sc. Computer Security, Sohar University | 2026–27 |
@@ -38,8 +79,10 @@ Student theses span the six themes of my [research](/research/):
 | Amna Akram | Combined Flow-Level and Protocol-Level Analysis for IoT Device Classification and Protocol Identification Using AI | MS IT, NUST SEECS | 2024 |
 | Muzamil Khan | AI-Based Credit Scoring Framework Ensembles with FICO Standard | MS CS, NUST SEECS | 2024 |
 
-## MS Theses Completed as Supervisor (16)
+</details>
 
+<details class="record" markdown="1">
+<summary>MS Theses Completed as Supervisor (16)</summary>
 | Year | Student | Thesis | Programme |
 |---|---|---|---|
 | 2026 | Sheikha Said Rashed Almamri | DeepGuard-MQTT: An Efficient Reinforcement Learning-Based Intrusion Detection System for MQTT-Based IoT Networks Using a Hybrid DQN-LSTM Architecture | M.Sc. Cyber Security, Sohar University |
@@ -59,14 +102,18 @@ Student theses span the six themes of my [research](/research/):
 | 2022 | Muhammad Luqman | Parameter-Based Threat Detection in Network Datasets Using Machine Learning Algorithms | MS CS, NUST SEECS |
 | 2020 | Muhammad Ahmad Bilal | Deep Learning-Based Malicious Traffic Detection in IoT Networks | MS CS, NUST SEECS |
 
-## MS Thesis Completed as Co-supervisor (1)
+</details>
 
+<details class="record" markdown="1">
+<summary>MS Thesis Completed as Co-supervisor (1)</summary>
 | Year | Student | Thesis | Programme |
 |---|---|---|---|
 | 2023 | Kiran Hamza | Towards a Generic Deep Model: Human Gait Analysis Using Wearable Devices for Smart Health Care in the Internet of Health Things | MS CS, NUST SEECS |
 
-## Undergraduate Final Year Projects (10)
+</details>
 
+<details class="record" markdown="1">
+<summary>Undergraduate Final Year Projects (10)</summary>
 | Year | Project | Students | Institution | Role |
 |---|---|---|---|---|
 | 2026–27, in progress | Designing and Deploying an AI-Driven Web Platform and Browser Extension for Real-Time Phishing Detection | Alzahraa Sultan Albousadi, Sara Jasim Al Ajmi, Waad Mohammed Albadi, Aaisha Nasser AlBuraiki | Sohar University | Supervisor |
@@ -80,29 +127,11 @@ Student theses span the six themes of my [research](/research/):
 | 2020 | Predicting Stock Market Using News | Mohammad Ziad Siddiqui, Sohaib Bin Abdul Bari, Maheer Farooq | NUST SEECS | Co-supervisor |
 | 2019 | Rabbt | Mirza Faizan Baig, Muhammad Waqas | NUST SEECS | Co-supervisor |
 
-## Committee Service
+</details>
 
+<details class="record" markdown="1">
+<summary>Committee Service</summary>
 - Guidance and Examination Committee member for 33 MS students (2019 – present) and 2 Ph.D. students at NUST SEECS
 - Final year project evaluation committee member: more than 100 undergraduate projects evaluated at NUST SEECS (2016 – 2026)
 
-## Prospective Students
-
-### What I Supervise
-
-I supervise MS and Ph.D. research in artificial intelligence for network security:
-
-- Intrusion detection and prevention for IoT, Industrial IoT, cloud and 5G networks
-- Phishing detection and URL classification
-- Encrypted traffic classification, and device and protocol identification
-- Security of the Internet of Medical Things
-- Datasets, benchmarking and class imbalance in network security
-
-### How to Contact Me
-
-Email [muhammad.zeeshan@ieee.org](mailto:muhammad.zeeshan@ieee.org) with:
-
-1. A short description of the problem you want to work on and why
-2. Your CV and transcripts
-3. Any research output, such as a thesis, paper or code
-
-A background in computer networks and machine learning is the most useful preparation.
+</details>

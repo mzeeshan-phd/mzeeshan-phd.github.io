@@ -53,6 +53,60 @@ def authors_html(a):
     return a.replace("M. Zeeshan", "<u>M. Zeeshan</u>")
 
 
+def bib_key(p, used):
+    last = re.sub(r"[^A-Za-z]", "", p["authors"].split(",")[0].split()[-1]) or "anon"
+    word = next((w for w in re.findall(r"[A-Za-z]+", p["title"]) if len(w) > 3), "paper")
+    key = f"{last.lower()}{p['year']}{word.lower()}"
+    k, n = key, 1
+    while k in used:
+        n += 1
+        k = f"{key}{chr(96 + n)}"
+    used.add(k)
+    return k
+
+
+def bib_entry(p, key):
+    authors = re.sub(r",?\s+and\s+", ", ", p["authors"]).split(", ")
+    f = {"author": " and ".join(a.strip() for a in authors), "title": "{" + p["title"] + "}", "year": str(p["year"])}
+    det = p.get("details") or ""
+    venue = p["venue"]
+    m = re.search(r",\s*pp\.\s*([\d–\- ]+)$", venue)
+    if m:
+        f["pages"] = m.group(1).replace("–", "--").replace(" ", "")
+        venue = venue[:m.start()]
+    for pat, name in ((r"vol\. ([^,]+)", "volume"), (r"no\. ([^,]+)", "number"),
+                      (r"pp\. ([^,]+)", "pages"), (r"art\. ([^,]+)", "articleno")):
+        mm = re.search(pat, det)
+        if mm:
+            f[name] = mm.group(1).replace("–", "--")
+    if p["type"] == "journal":
+        kind, f["journal"] = "article", venue
+    else:
+        kind, f["booktitle"] = "inproceedings", re.sub(r"^Proc\. ", "", venue)
+        f["publisher"] = "IEEE"
+    if p.get("doi"):
+        f["doi"] = p["doi"]
+    elif p.get("url"):
+        f["url"] = p["url"]
+    if p.get("status") == "accepted":
+        f["note"] = "Accepted"
+    order = ["author", "title", "journal", "booktitle", "volume", "number", "articleno", "pages",
+             "year", "publisher", "doi", "url", "note"]
+    f = {k: v.replace("&", r"\&") for k, v in f.items()}
+    body = ",\n".join(f"  {k} = {{{f[k]}}}" if k != "title" else f"  title = {f[k]}" for k in order if k in f)
+    return f"@{kind}{{{key},\n{body}\n}}"
+
+
+BIB = {}
+
+
+def build_bib():
+    used = set()
+    for p in sorted(PUBS, key=lambda p: (-p["year"], p["type"] != "journal")):
+        BIB[id(p)] = bib_entry(p, bib_key(p, used))
+    return "\n\n".join(BIB[id(p)] for p in sorted(PUBS, key=lambda p: (-p["year"], p["type"] != "journal"))) + "\n"
+
+
 def pub_row(p, show_citations=False):
     label = f"{esc(p['label'])} ’{str(p['year'])[2:]}"
     venue = esc(p["venue"]) + (", " + esc(p["details"]) if p.get("details") else "")
@@ -61,7 +115,15 @@ def pub_row(p, show_citations=False):
         tags += '<span class="tag">accepted</span>'
     if show_citations and p.get("citations"):
         tags += f'<span class="tag">cited {p["citations"]} times</span>'
-    link = f' &middot; <a href="https://doi.org/{p["doi"]}">doi</a>' if p.get("doi") else ""
+    if p.get("doi"):
+        link = f' &middot; <a href="https://doi.org/{p["doi"]}">doi</a>'
+    elif p.get("url"):
+        link = f' &middot; <a href="{esc(p["url"])}">IEEE Xplore</a>'
+    else:
+        link = ""
+    if id(p) in BIB:
+        link += (' &middot; <details class="bib"><summary>BibTeX</summary><pre>'
+                 + esc(BIB[id(p)]) + "</pre></details>")
     return (f'<tr><td class="v">{label}</td><td><span class="t">{esc(p["title"])}</span>{tags}'
             f'<span class="a">{authors_html(p["authors"])}</span>'
             f'<span class="d">{venue}{link}</span></td></tr>')
@@ -102,7 +164,9 @@ JSONLD = {
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "National University of Sciences and Technology (NUST)"},
     "knowsAbout": ["Network security", "Intrusion detection", "Internet of Things security",
                    "Phishing detection", "Machine learning", "Computer networks"],
-    "sameAs": ["https://scholar.google.com.pk/citations?user=bIB6sP4AAAAJ&hl=en",
+    "identifier": [{"@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0003-4417-1365"},
+                   {"@type": "PropertyValue", "propertyID": "Scopus Author ID", "value": "57214970753"}],
+    "sameAs": ["https://scholar.google.com/citations?user=bIB6sP4AAAAJ&hl=en",
                "https://orcid.org/0000-0003-4417-1365",
                "https://www.scopus.com/authid/detail.uri?authorId=57214970753",
                "https://www.linkedin.com/in/zeeshanbhatti/"],
@@ -126,9 +190,19 @@ def relativise(page, url):
     return re.sub(r'(href|src)="/(?!/)', lambda m: f'{m.group(1)}="{prefix}', page)
 
 
+def label_cells(table):
+    heads = [re.sub(r"<[^>]+>", "", h).strip() for h in re.findall(r"<th[^>]*>(.*?)</th>", table, re.S)]
+
+    def row(m):
+        i = iter(range(len(heads)))
+        return re.sub(r"<td(?=[ >])", lambda c: '<td data-label="%s"' % html.escape(heads[next(i, 0)] if heads else ""),
+                      m.group(0))
+    return re.sub(r"<tr>(?:(?!</tr>).)*<td.*?</tr>", row, table, flags=re.S) if heads else table
+
+
 def render(meta, body_html, today):
     url = meta["permalink"]
-    nav = "\n".join('<a href="%s"%s>%s</a>' % (u, ' class="on"' if url == u else "", esc(t)) for t, u in NAV)
+    nav = "\n".join('<a href="%s"%s>%s</a>' % (u, ' class="on" aria-current="page"' if url == u else "", esc(t)) for t, u in NAV)
     title = meta["title"]
     full_title = "Muhammad Zeeshan, PhD, SMIEEE" if url == "/" else f"{title} - {SITE_TITLE}"
     jsonld = ('<script type="application/ld+json">' + json.dumps(JSONLD) + "</script>") if url == "/" else ""
@@ -142,14 +216,15 @@ def render(meta, body_html, today):
 
 def main():
     today = datetime.date.today()
+    (ROOT / "files" / "publications.bib").write_text(build_bib(), encoding="utf-8")
     urls, blk = [], blocks()
     for name in PAGES:
         meta, body = parse(SRC / "content" / f"{name}.md")
-        body_html = markdown.markdown(body, extensions=["tables", "attr_list", "sane_lists", "smarty"])
+        body_html = markdown.markdown(body, extensions=["tables", "attr_list", "sane_lists", "smarty", "md_in_html"])
         for k, v in blk.items():
             body_html = body_html.replace("<p>{{%s}}</p>" % k, v)
         assert "{{" not in body_html, name
-        body_html = re.sub(r"<table>.*?</table>", lambda m: '<div class="table-scroll">' + m.group(0) + "</div>",
+        body_html = re.sub(r"<table>.*?</table>", lambda m: '<div class="table-scroll">' + label_cells(m.group(0)) + "</div>",
                            body_html, flags=re.S)
         out = ROOT / meta["permalink"].strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -164,7 +239,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         target = SITE_URL + new
         (d / "index.html").write_text(
-            f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{target}">'
+            f'<!doctype html><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="{target}">'
             f'<meta http-equiv="refresh" content="0; url={target}"><p>This page has moved to <a href="{target}">{target}</a>.</p>\n')
     sm = "".join(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
     (ROOT / "sitemap.xml").write_text(
