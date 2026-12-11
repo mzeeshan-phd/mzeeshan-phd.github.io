@@ -10,7 +10,7 @@ description: News and publication announcements from Muhammad Zeeshan, PhD, SMIE
 - **Nov:** Conference paper "Hybrid LSTM-autoencoder for intelligent IIoT intrusion detection" accepted at IEEE ICoDT2 2026, NUST, Islamabad (17–18 November).
 - **Feb:** Conference paper "Detection of MITM ARP Spoofing Attack: A Machine Learning-Based Framework" published at ICACS 2026, Lahore. [Read the paper](https://doi.org/10.1109/ICACS69208.2026.11433127)
 - **Feb:** Conference paper "Identifying website applications through zero-content URL classification" published at ICACS 2026, Lahore.
-- Research grant approved by the Ministry of Higher Education, Research and Innovation (MoHERI), Oman, for "Secure Internet of Medical Things Infrastructures for Smart Healthcare" (Co-Principal Investigator, 2026–2028).
+- Research grant approved by the Ministry of Higher Education, Research and Innovation (MoHERI), Oman, for "Secure and Explainable AI-Enabled IoMT Frameworks for Decision Support in Smart Healthcare Systems" (Co-Principal Investigator, 2026–2028).
 
 ## 2025
 

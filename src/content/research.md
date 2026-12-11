@@ -72,7 +72,7 @@ This work keeps my academic research grounded in the practical constraints of op
 - Publish cloud-specific and 5G benchmark datasets with a consistent attack taxonomy.
 - Use agentic AI to support security investigation and response, grounded in evidence from enterprise logs.
 - Model attacks as sequences of MITRE ATT&CK techniques for earlier, multi-stage detection.
-- Secure Internet of Medical Things infrastructures for smart healthcare, under the MoHERI-funded project (2026 – 2028).
+- Secure and explainable AI-enabled IoMT frameworks for decision support in smart healthcare, under the MoHERI-funded project (2026 – 2028).
 - Make detection robust to generated phishing content and adversarial inputs.
 
 ## Research Group

@@ -8,7 +8,7 @@ description: Research grants, industry-funded projects and R&D projects of Muham
 
 | Period | Project | Funder | Role |
 |---|---|---|---|
-| 2026 – 2028 | **Secure Internet of Medical Things Infrastructures for Smart Healthcare** | Ministry of Higher Education, Research and Innovation (MoHERI), Oman, Block Funding Program | Co-Principal Investigator |
+| 2026 – 2028 | **Secure and Explainable AI-Enabled IoMT Frameworks for Decision Support in Smart Healthcare Systems** | Ministry of Higher Education, Research and Innovation (MoHERI), Oman, Block Funding Program | Co-Principal Investigator |
 | 2021 – 2025 | **AI-enabled Cyber Security, Intrusion Detection and Prevention Systems and Networking** | Valyrian Systems Inc., USA (industry-funded R&D) | Principal Investigator |
 
 ## Earlier R&D Projects

@@ -28,7 +28,7 @@ SUPSTATS = [("16", "MS theses completed"), ("8", "MS students in progress"), ("2
 HOME_NEWS = [
     ("Nov 2026", "Two papers accepted at IEEE ICoDT2 2026, Islamabad"),
     ("Feb 2026", "Two papers published at ICACS 2026, Lahore"),
-    ("2026", "MoHERI research grant approved: Secure Internet of Medical Things Infrastructures for Smart Healthcare (Co-Principal Investigator, 2026 – 2028)"),
+    ("2026", "MoHERI research grant approved: Secure and Explainable AI-Enabled IoMT Frameworks for Decision Support in Smart Healthcare Systems (Co-Principal Investigator, 2026 – 2028)"),
     ("Sep 2025", "Joined Sohar University, Oman, as Associate Professor"),
     ("May 2025", "Two papers published at AIIT 2025"),
     ("2025", "Article published in the Journal of the Franklin Institute"),

@@ -8,6 +8,17 @@ description: Academic leadership, accreditation, conference committees and revie
 
 **Sohar University, Faculty of Computing and Information Technology**
 
+- Member, Faculty and GFP Academic Board
+- Member, Faculty and GFP Examination Board
+- Member, Faculty Exam Moderation Committee
+- Member, University Compulsory Internship Working Group (2026)
+- Member, Faculty Certified Workshops team
+- Member, Final Year Project evaluation committee
+- Course coordinator for one or two courses every semester
+- Course moderator for at least one course every semester
+- Peer reviewer of teaching for a colleague every semester
+- Academic advisor to undergraduate students
+- Ph.D. Computer Science proposal evaluation
 - Research and development, research management and policy development
 - Accreditation, curriculum development and self-assessment reporting
 
@@ -52,6 +63,11 @@ description: Academic leadership, accreditation, conference committees and revie
 - Judge, QS Reimagine Education Awards 2024, London, United Kingdom
 - External examiner, Ph.D. theses: Capital University of Science and Technology (CUST), Islamabad; PMAS Arid Agriculture University, Rawalpindi
 - External examiner, MS theses: Air University, Islamabad; Allama Iqbal Open University, Islamabad; Riphah International University, Islamabad
+
+## Workshops Conducted
+
+- Research Proposal Development and Advanced Research Methodology and Data Collection Techniques, workshop for M.Sc. students, Faculty of Computing and Information Technology, Sohar University, October 2025
+- Cybersecurity for Final Year Projects, online workshop for undergraduate students, Faculty of Computing and Information Technology, Sohar University, November 2025
 
 ## Conference Organisation
 
