@@ -31,8 +31,8 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 
 - **Consultant, Research and Development, and Principal Investigator**, Valyrian Systems Inc., USA, Aug 2021 – Jun 2025
 - **Project Manager**, PingER project with SLAC, Stanford University, NUST SEECS, Nov 2010 – Oct 2011
-- **Senior Design Engineer**, Center of Research in Networks and Telecommunications, Capital University of Science and Technology, Jul 2009 – Feb 2010
-- **Software Design Engineer**, Advanced Communications, Feb 2008 – Apr 2009
+- **Senior Design Engineer (Researcher)**, Center of Research in Networks and Telecommunications (CoReNeT), Capital University of Science and Technology (formerly Mohammad Ali Jinnah University), Jul 2009 – Feb 2010
+- **Software Design Engineer**, Advanced Communications (AdvancedIMS Inc., DBA AdvOSS), Feb 2008 – Apr 2009
 
 ## Honors and Awards
 

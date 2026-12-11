@@ -16,8 +16,8 @@ description: Research grants, industry-funded projects and R&D projects of Muham
 | Period | Project | Organisation and funder | Role |
 |---|---|---|---|
 | 2010 – 2011 | **PingER (Ping End-to-end Reporting)**: network performance monitoring for the HEC PERN network | NUST SEECS with SLAC, Stanford University. Funded by HEC Pakistan | Project Manager |
-| 2009 – 2010 | **End-to-End Mobility Management Framework for Multi-Homed Mobile Devices** | Capital University of Science and Technology. Funded by ICT R&D Pakistan | Senior Design Engineer |
-| 2008 – 2009 | **Open-source IP Multimedia Subsystem (IMS) Core Network Elements** | Advanced Communications. Funded by ICT R&D Pakistan | Software Design Engineer |
+| 2009 – 2010 | **End-to-End Mobility Management Framework for Multi-Homed Mobile Devices** | CoReNeT, Capital University of Science and Technology (formerly Mohammad Ali Jinnah University). Funded by ICT R&D Pakistan | Senior Design Engineer (Researcher) |
+| 2008 – 2009 | **Open-source IP Multimedia Subsystem (IMS) Core Network Elements** (Core Components of 4G Telecomm Infrastructure) | Advanced Communications (AdvancedIMS Inc., DBA AdvOSS), a joint venture with Mohammad Ali Jinnah University. Funded by ICT R&D Pakistan | Software Design Engineer |
 
 ## Fellowships
 
