@@ -19,34 +19,44 @@ description: Academic leadership, accreditation, conference committees and revie
 - Peer reviewer of teaching for a colleague every semester
 - Academic advisor to undergraduate students
 - Ph.D. Computer Science proposal evaluation
-- Research and development, research management and policy development
-- Accreditation, curriculum development and self-assessment reporting
 
 **National University of Sciences and Technology (NUST), SEECS**
 
 - Acting Head of Department, Computer Science (July 2024)
 - Head, Knowledge Group for Computer Networks and Communication: courses and research (2023 – 2025)
 - Head, University Ranking (QS) Committee, SEECS (2018 – 2020)
-- Team Lead, Industry-Academia Coordination Team (2017 – 2018)
+- Team Lead, Industry-Academia Coordination Team (2017 – 2018): industrial visits, Industry Advisory Board, industrial final year projects and industry judges for Open House
+- Head, Industry and Alumni Coordination Committee, SEECS (2017)
+- Head, Open House Industry and Sponsorship Committee, Department of Computing (2017)
 - Research Fellow, SEECS Research Team (2017 – 2020)
 - Member, Research Management and Policy Development Committee
 - Member, Outcome Based Education Committee
 - Member, Ph.D. Evaluation and Acceptance Committee, MS admission panels and programme review committees
 - Member, faculty hiring committee
 - Member, Cisco Collaboration Team (2021 – 2025)
+- Member, Subject Equivalence Committee (2022 – 2024)
+- Member, Rector's Gold Medal evaluation panel, BSCS (2024)
+- Member, FICS evaluation committees (2018 – 2020)
+- Evaluation panels for final year projects, including Design Expo and mid and final defences (2017 – 2025)
+- Class and laboratory quality audits (2018 – 2025)
+- Student advisor (2017 – 2020)
+- Convocation and Open House committees (2017 – 2024)
 
 **Iqra University, Islamabad Campus**
 
 - Head, curriculum review committees for the BSCS and BS Telecommunication programmes
 - Head, computing laboratories committee
 - Member, hiring committee for faculty and lab engineers
+- Reviewed the final year project policy for undergraduate degrees and the thesis policy for graduate degrees
 
 ## Accreditation and Quality Assurance
 
 - Focal Person, Self Assessment Reports and NCEAC accreditation, Department of Computing, NUST SEECS (2020 – 2025)
 - Head, Computer Science UG/PG NCEAC and Self Assessment Report Committee, NUST SEECS (2022 – 2025)
 - Led the NCEAC re-accreditation of the BSCS programme at NUST (2022), recognised with a letter of appreciation from the Head of Department
-- Prepared Self Assessment Reports for the BSCS, MS CS, MS IT and Ph.D. CS programmes at NUST
+- Prepared the BSCS change-of-scope and re-accreditation applications and the SAR action plans (2022 – 23)
+- Prepared Self Assessment Reports for the BSCS, MS CS, MS IT and Ph.D. CS programmes at NUST; Head of the MS IT SAR team (2017 – 18)
+- Alumni coordination and Day Officer for the NCEAC visit, and industry coordination for the PEC visit (2018)
 - Member, NUST Academic Audit and Review Sub-Committee and curriculum review sub-committees (2017 – 2018)
 - Member, MS and Ph.D. programme review teams, including the NUST Self Graduate Programme Review (2025)
 - Head, committee for accreditation visits for the BSCS and BS Telecommunication programmes, Iqra University
@@ -56,23 +66,29 @@ description: Academic leadership, accreditation, conference committees and revie
 - Author of the NUST working paper that added a Computer and Wireless Networks track to the MS Computer Science degree, approved by the 52nd NUST Academic Council (2019)
 - Author of the NUST working paper on increasing the BSCS intake (2023)
 - Added three networking courses to the MS IT programme at NUST (2017 – 18)
+- Head, NUST Computer Science committee on course contents and outlines for the NUST website: BSCS, MS CS and Ph.D. CS (2023 – 24)
 - Designed the postgraduate course *AI-Enabled Networking and Cybersecurity* at NUST (2025)
 
 ## External Examining and Judging
 
 - Judge, QS Reimagine Education Awards 2024, London, United Kingdom
 - External examiner, Ph.D. theses: Capital University of Science and Technology (CUST), Islamabad; PMAS Arid Agriculture University, Rawalpindi
-- External examiner, MS theses: Air University, Islamabad; Allama Iqbal Open University, Islamabad; Riphah International University, Islamabad
+- External examiner, MS theses: Air University, Islamabad (including MS Cyber Security); Allama Iqbal Open University, Islamabad; Riphah International University, Islamabad
+- Research project proposal reviewer, Pakistan Science Foundation (2021 – 22)
 
 ## Workshops Conducted
 
 - Research Proposal Development and Advanced Research Methodology and Data Collection Techniques, workshop for M.Sc. students, Faculty of Computing and Information Technology, Sohar University, October 2025
 - Cybersecurity for Final Year Projects, online workshop for undergraduate students, Faculty of Computing and Information Technology, Sohar University, November 2025
 
-## Conference Organisation
+## Conference and Event Organisation
 
 - Organising committee member, International Conference on Digital Futures and Transformative Technologies (ICoDT2), 2021
 - Organising committee member and Poster Session Chair, IEEE HONET-ICT, 2018
+- Organised the IP Filing Seminar, NUST SEECS, 2020
+- Organised the Poster Competition and Star Researcher 2019 (undergraduate, postgraduate and Ph.D.), NUST SEECS
+- Organising committee member, ExTRA-OPAL, NUST SEECS, 2019
+- Organised an invited talk by Prof. Feng Xia, NUST SEECS, 2018
 
 ## Technical Program Committee Member
 
