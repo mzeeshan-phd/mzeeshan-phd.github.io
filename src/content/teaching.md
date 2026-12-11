@@ -20,7 +20,7 @@ I have taught computer networks, security and core computer science at undergrad
 **Course and curriculum design.**
 
 - Designed the postgraduate course *AI-Enabled Networking and Cybersecurity* at NUST (Spring 2025).
-- Authored the university-level proposal to add a Networking track to the MS Computer Science degree at NUST.
+- Authored the university-level proposal that added a Computer and Wireless Networks track to the MS Computer Science degree at NUST, approved by the 52nd NUST Academic Council (2019).
 - Led curriculum review committees for the BSCS and BS Telecommunication programmes at Iqra University.
 - Experience with outcome-based education and programme accreditation as team lead; see [Leadership and Service](/service/).
 
@@ -34,7 +34,8 @@ I have taught computer networks, security and core computer science at undergrad
 ### National University of Sciences and Technology (NUST), Islamabad (2016 – 2025)
 
 - **Postgraduate:** AI-Enabled Networking and Cybersecurity (Spring 2025), Wireless Sensor Networks (Spring 2023, 2024), Performance Analysis of Networks (Spring 2021, 2022), Wireless Networks (Spring 2017 – 2020)
-- **Undergraduate:** Computer Networks (Fall 2018 – Fall 2023, Spring 2023), Operating Systems (Fall 2016, Fall 2017, Spring 2024), Computer Programming (Fall 2016, Spring 2025), Fundamentals of ICT (Fall 2020)
+- **Undergraduate:** Computer Networks for Computer Science, Software Engineering and Data Science (Fall 2018 – Fall 2024, Spring 2022, Spring 2023), Operating Systems (Fall 2016, Fall 2017, Spring 2024), Computer Programming (Fall 2016, Spring 2025), Fundamentals of Computer Programming (Spring 2017), Advanced Topics in Computing (Spring 2023), Fundamentals of ICT (Fall 2020)
+- **Cisco Networking Academy:** Instructor (2024 – 25); delivered four NetAcad courses to NUST students: Networking Basics, Introduction to Cybersecurity, C++ Essentials 1 and C Essentials 2
 
 ### Iqra University, Islamabad Campus (2013 – 2016)
 

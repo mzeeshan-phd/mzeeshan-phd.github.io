@@ -37,6 +37,9 @@ description: Curriculum vitae of Muhammad Zeeshan, PhD, SMIEEE.
 ## Honors and Awards
 
 - Senior Member, IEEE, since 2018
+- Judge, QS Reimagine Education Awards 2024, London, United Kingdom, December 2024
+- Letter of appreciation from the Head of Department of Computing, NUST SEECS, for leading the NCEAC re-accreditation of the BSCS programme, 2022
+- HEC Approved Ph.D. Supervisor, Higher Education Commission, Pakistan, since 2018
 - International Research Support Initiative Program (IRSIP) fellowship, Higher Education Commission (HEC), Pakistan: research visit to Michigan State University, USA, January – June 2015
 - Indigenous Ph.D. Fellowship, Batch III, Higher Education Commission (HEC), Pakistan, 2007 – 2013
 
