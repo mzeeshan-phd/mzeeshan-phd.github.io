@@ -230,6 +230,10 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(render(meta, body_html, today), encoding="utf-8")
         urls.append(meta["permalink"])
+    links = (SRC / "links.html").read_text(encoding="utf-8").format(site_url=SITE_URL, year=today.year)
+    (ROOT / "links").mkdir(exist_ok=True)
+    (ROOT / "links" / "index.html").write_text(links, encoding="utf-8")
+    urls.append("/links/")
     meta = {"title": "Page Not Found", "permalink": "/404.html", "description": "Page not found."}
     (ROOT / "404.html").write_text(
         render(meta, '<p>Sorry, that page does not exist. Return to the <a href="/">home page</a>.</p>', today),
