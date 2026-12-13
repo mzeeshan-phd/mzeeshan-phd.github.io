@@ -9,7 +9,7 @@ description: Academic leadership, accreditation, conference committees and revie
 **Sohar University, Faculty of Computing and Information Technology**
 
 - Member, Faculty and GFP Academic Board
-- Member, Faculty and GFP Examination Board
+- Member, Faculty Examination Board, FCIT
 - Member, Faculty Exam Moderation Committee
 - Member, University Compulsory Internship Working Group (2026)
 - Member, Faculty Certified Workshops team
