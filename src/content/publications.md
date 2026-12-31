@@ -13,8 +13,8 @@ December 2026.
 
 | Source | Citations | h-index | i10-index |
 |---|---|---|---|
-| [Google Scholar](https://scholar.google.com.pk/citations?user=bIB6sP4AAAAJ&hl=en) | 1,300 | 17 | 19 |
-| [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57214970753) | 1,200 | 18 | — |
+| [Google Scholar](https://scholar.google.com.pk/citations?user=bIB6sP4AAAAJ&hl=en) | 1,308 | 17 | 19 |
+| [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57214970753) | 1,210 | 18 | — |
 
 ## Selected Publications
 
